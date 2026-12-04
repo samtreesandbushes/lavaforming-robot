@@ -17,6 +17,6 @@ Four servos, on SSC-32U channels 0 and 1 (femur and tibia of one leg) and 4 and 
 
 The playlist sketch is [MIT](LICENSE) © 2026 Sam Rees. It was written in collaboration with ChatGPT (OpenAI).
 
-`config/Quad_CFG.h` is adapted from a configuration file for the Phoenix code, originally by Jeroen Janssen and ported to Arduino by Kurt Eckhardt ([Arduino_Phoenix_Parts](https://github.com/KurtE/Arduino_Phoenix_Parts)); it keeps that project's licence and is not covered by the MIT licence. The name "Jebediah" comes from its original header.
+`config/Quad_CFG.h` is adapted from a configuration file for the Phoenix code, originally by Jeroen Janssen and ported to Arduino by Kurt Eckhardt ([Arduino_Phoenix_Parts](https://github.com/KurtE/Arduino_Phoenix_Parts)); it keeps that project's licence and is not covered by the MIT licence.
 
 *Lavaforming* is a project by s.ap arkitektar.
