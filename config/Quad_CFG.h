@@ -1,10 +1,10 @@
 // Robot configuration for the Phoenix hexapod/quadruped code (original by Jeroen Janssen, Arduino port by
 // Kurt Eckhardt: https://github.com/KurtE/Arduino_Phoenix_Parts), adapted by Sam Rees for the Lavaforming robot.
-// "Jebediah" is the name in the original header. Unfinished: the serial setup below assumes a board with extra
+// Unfinished: the serial setup below assumes a board with extra
 // serial ports, which the BotBoarduino does not have.
 
 //=============================================================================
-// Project: Jebediah the Quadruped Robot
+// Project: Lavaforming robot (quadruped)
 //
 // Description: This code controls a quadruped robot with three degrees of 
 //              freedom per leg.
