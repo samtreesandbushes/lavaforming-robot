@@ -1,6 +1,6 @@
 # Lavaforming robot
 
-Code for a small legged robot made for *Lavaforming*, s.ap arkitektar's project imagining cities built from flowing lava (Iceland's pavilion at the 2025 Venice Architecture Biennale). Part of Reykjavik Robotics. The robot is my rebuild of Toglefritz's [3D Printed Quadruped Robot](https://www.instructables.com/A-3D-Printed-Quadruped-Robot/).
+Code for a quadruped robot made for the *Lavaforming* installation at Listasafn Reykjavíkur (Reykjavík Art Museum). *Lavaforming*, s.ap arkitektar's project imagining cities built from flowing lava, was Iceland's pavilion at the 2025 Venice Architecture Biennale. Part of Reykjavik Robotics. The robot is my rebuild of Toglefritz's [3D Printed Quadruped Robot](https://www.instructables.com/A-3D-Printed-Quadruped-Robot/).
 
 The robot runs a looping playlist of moods rather than walking: it wakes up, gets jittery, sleeps (sometimes twitching), moves in slow motion, waves its lower legs like seaweed and dances.
 
