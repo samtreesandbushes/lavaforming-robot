@@ -4,6 +4,8 @@ Code for a quadruped robot prototype built with s.ap arkitektar to test their ne
 
 The robot runs a looping playlist of moods rather than walking: it wakes up, gets jittery, sleeps (sometimes twitching), moves in slow motion, waves its lower legs like seaweed and dances.
 
+![Diagram: the BotBoarduino sends moves over serial to an SSC-32U, which drives four servos (femur and tibia of two legs); below, the ten moods of the playlist with their lengths, about four minutes in all, looping](docs/robot-diagram.svg)
+
 ## Files
 
 - `LavaformingRobotMotion/LavaformingRobotMotion.ino` – the motion playlist. Runs on a Lynxmotion BotBoarduino and sends grouped moves to an SSC-32U servo controller over serial at 115200 baud.
